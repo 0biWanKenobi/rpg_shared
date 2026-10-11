@@ -6,6 +6,7 @@
       "name": "@0biwankenobi/rpg-shared",
       "dependencies": {
         "@googleapis/drive": "^22.0.0",
+        "@journeyapps/wa-sqlite": "^2.0.4",
         "@noble/hashes": "^2.4.0",
       },
       "devDependencies": {
@@ -95,6 +96,8 @@
     "@googleapis/drive": ["@googleapis/drive@22.0.0", "", { "dependencies": { "googleapis-common": "^8.0.0" } }, "sha512-u21JQPR5mGKt8OqjsDndb+l5b44IXCKTum+P1Q1rlWmi2pUNZqcNeq7csx06xlwj+UeZv5/ZhhhAjziVZu86Dg=="],
 
     "@isaacs/cliui": ["@isaacs/cliui@8.0.2", "", { "dependencies": { "string-width": "^5.1.2", "string-width-cjs": "npm:string-width@^4.2.0", "strip-ansi": "^7.0.1", "strip-ansi-cjs": "npm:strip-ansi@^6.0.1", "wrap-ansi": "^8.1.0", "wrap-ansi-cjs": "npm:wrap-ansi@^7.0.0" } }, "sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA=="],
+
+    "@journeyapps/wa-sqlite": ["@journeyapps/wa-sqlite@2.0.11", "", {}, "sha512-Q512rHgtqc9yjJW64T7gqmZc214lgAw9TdT6VrbeYn4MA2fmvKoyrLOZv7NT7NlJBPX2MDM+dF2pLnLLEaJW2w=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
